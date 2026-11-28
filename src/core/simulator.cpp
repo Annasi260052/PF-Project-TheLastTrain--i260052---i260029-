@@ -364,8 +364,10 @@ void runSimulation(int& playerFloor, int& playerRoom,
     while (startOk == false) {
         int startFloor = 0;
         int startRoom = 0;
-        cout << "Choose your starting room (floor 1-5, room 1-4): ";
-        cin >> startFloor >> startRoom;
+        cout << "Choose your starting floor(1-5): "<<endl;
+        cin >> startFloor;
+        cout << "Choose your starting room(1-4)"<<endl;
+        cin >> startRoom;
         if (cin.fail()) {
             if (cin.eof()) {
                 return;
@@ -508,15 +510,15 @@ void runSimulation(int& playerFloor, int& playerRoom,
                 cout << "No saved game could be loaded." << endl;
             }
         } else if (stringEquals(command, "help") == true) {
-            cout << "move <floor> <room> - go to a connected room" << endl;
-            cout << "inspect             - search the room for clues" << endl;
-            cout << "collect <symbol>    - pick up an item" << endl;
-            cout << "use <symbol>        - use an item you carry" << endl;
-            cout << "unlock <code>       - enter the cabinet code" << endl;
-            cout << "map                 - show the building" << endl;
-            cout << "objectives          - show your objectives" << endl;
-            cout << "save / load         - save or load the game" << endl;
-            cout << "quit                - end the game" << endl;
+            cout << "move <floor> <room> go to a connected room" << endl;
+            cout << "inspect             search the room for clues" << endl;
+            cout << "collect <symbol>    pick up an item" << endl;
+            cout << "use <symbol>        use an item you carry" << endl;
+            cout << "unlock <code>       enter the cabinet code" << endl;
+            cout << "map                 show the building" << endl;
+            cout << "objectives          show your objectives" << endl;
+            cout << "save / load         save or load the game" << endl;
+            cout << "quit                to leave the game" << endl;
         } else if (stringEquals(command, "quit") == true) {
             quit = true;
             gameOver = true;
