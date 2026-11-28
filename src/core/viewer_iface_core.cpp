@@ -9,8 +9,8 @@ void renderDashboard(int playerFloor, int playerRoom, int energy, int time, int 
                      const char inventory[MAX_INVENTORY_CAPACITY], int inventoryCount,
                      int emergencyTripsLeft)
  { // Room and values printing //
-  if (playerFloor >= 0 && playerRoom >= 0)
-   {cout << "F" << playerFloor + 1 << "-R" << playerRoom + 1 << endl;}
+  if (playerFloor > 0 && playerRoom > 0)
+   {cout << "F" << playerFloor << "-R" << playerRoom << endl;}
   else
    {cout << "Not selected yet" << endl;}
   cout << "| Energy Level: " << energy << endl;
@@ -29,18 +29,18 @@ void renderDashboard(int playerFloor, int playerRoom, int energy, int time, int 
  void renderRoomDetails(int floor, int room,
                        const char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM],
                        int entityCount)
- {cout << "F" << (floor + 1) << "-R" << (room + 1) << endl;
+ {cout << "F" << (floor) << "-R" << (room) << endl;
   for (int i = 0; i < entityCount; i++)
-   {cout << getEntityName(roomEntities[floor][room][i]) << endl;}
+   {cout << getEntityName(roomEntities[floor - 1][room - 1][i]) << endl;}
  }
 
  void renderAsciiBuilding(int playerFloor, int playerRoom)
   {for (int i = 4; i >= 0; i--)
    {for (int j = 0; j <= 3; j++)
-     {if (i == playerFloor && j == playerRoom)
+     {if (i + 1 == playerFloor && j + 1 == playerRoom)
        cout << "[P] ";
       else
-       cout << "F" << i << "-R" << j << " ";}
+       cout << "F" << i + 1 << "-R" << j + 1 << " ";}
     cout << endl;}
   }
 

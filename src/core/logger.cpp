@@ -16,7 +16,7 @@ bool saveGameStateToFile(const char* filename,
   if (!file.is_open())
    return false;
  // Player Location as F R //
- file << "Location " << playerFloor + 1 << " " << playerRoom + 1 << endl;
+ file << "Location " << playerFloor << " " << playerRoom << endl;
  file << "Energy: " << energy << endl;
  file << "Time: " << time << endl;
  file << "Score: " << score << endl;
@@ -66,8 +66,6 @@ bool loadGameStateFromFile(const char* filename,
    return false;
  // Player Location as F R //
  file >> types >> playerFloor >> playerRoom;
- playerFloor -= 1;
- playerRoom -= 1;
  file >> types >> energy;
  file >> types >> time;
  file >> types >> score;

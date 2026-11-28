@@ -49,11 +49,11 @@ const char* getEntityName(char entitySymbol)
 // 2. //
 bool validateStartingRoom(int startFloor, int startRoom, const char horizontalConn[NUM_FLOORS][ROOMS_PER_FLOOR - 1])
  {bool statusRoom = true;
-  if (startFloor < 0 || startFloor >= NUM_FLOORS)
+  if (startFloor - 1 < 0 || startFloor - 1 >= NUM_FLOORS)
    {statusRoom = false;}
-  else if (startRoom < 0 || startRoom >= ROOMS_PER_FLOOR)
+  else if (startRoom - 1 < 0 || startRoom - 1 >= ROOMS_PER_FLOOR)
    {statusRoom = false;}
-  else if (horizontalConn[startFloor][0] == CONN_NONE)
+  else if (horizontalConn[startFloor - 1][0] == CONN_NONE)
    {statusRoom = false;}
   return statusRoom;
  }
@@ -169,8 +169,8 @@ bool validateStartingRoom(int startFloor, int startRoom, const char horizontalCo
      {if (valueOfKO[0] == 'F' && valueOfKO[1] >= '1' && valueOfKO[1] <= '5' &&
           valueOfKO[2] == '-' && valueOfKO[3] == 'R' &&
           valueOfKO[4] >= '1' && valueOfKO[4] <= '4')
-        {playerRoom = valueOfKO[4] - '1';
-         playerFloor = valueOfKO[1] - '1';}
+        {playerRoom = valueOfKO[4] - '0';
+         playerFloor = valueOfKO[1] - '0';}
      }
     // Initial energy - score //
     // 1. // 
