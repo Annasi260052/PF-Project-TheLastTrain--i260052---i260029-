@@ -398,6 +398,8 @@ void runSimulation(int& playerFloor, int& playerRoom,
         objectives[OBJ_LIFT2_ACTIVE] = lift2Operational;
         renderDashboard(playerFloor, playerRoom, energy, time, score,
                         inventory, inventoryCount, emergencyTripsLeft);
+        renderRoomDetails(playerFloor, playerRoom, roomEntities, entityCounts[playerFloor-1][playerRoom-1]);
+        renderAsciiBuilding(playerFloor, playerRoom);
         char command[MAX_NAME_LEN];
         cout << "Enter command: ";
         cin >> setw(MAX_NAME_LEN) >> command;
