@@ -94,7 +94,7 @@ bool validateStartingRoom(int startFloor, int startRoom, const char horizontalCo
     {if (line[j] == '-' && line[j+1] == 'R' && (line[j+2] == '2' || line[j+2] == '3' || line[j+2] == '4'))
       {char symbol = line[j-4];
        if (symbol == '1' && line[j-5] == 'L')
-        {horizontalConn[floorIndex][connIndex] = CONN_DOOR;}
+        {horizontalConn[floorIndex][connIndex] = CONN_NONE;}
        else if (symbol == 'D')
         {horizontalConn[floorIndex][connIndex] = CONN_DOOR;}
        else if (symbol == 'W')
