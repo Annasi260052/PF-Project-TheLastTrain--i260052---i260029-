@@ -387,8 +387,6 @@ void runSimulation(int& playerFloor, int& playerRoom,
             cout << "That room does not exist." << endl;
         }}
     cout << "Type help to see the list of commands." << endl;
-    renderRoomDetails(playerFloor, playerRoom, roomEntities,
-                      entityCounts[playerFloor - 1][playerRoom - 1]);
     bool lift2Operational = false;
     bool quit = false;
     bool gameOver = false;
