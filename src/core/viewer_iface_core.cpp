@@ -5,7 +5,7 @@
 using namespace std;
 
 // Terminal UI and dashboard rendering using primitive parameters
-void renderDashboard(int playerFloor, int playerRoom, int energy, int time, int score,
+void renderDashboard( int energy, int time, int score,
                      const char inventory[MAX_INVENTORY_CAPACITY], int inventoryCount,
                      int emergencyTripsLeft)
  {
