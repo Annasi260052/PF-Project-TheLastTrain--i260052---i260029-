@@ -53,6 +53,9 @@ bool loadGameStateFromFile(const char* filename,
                            char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM],
                            int entityCounts[NUM_FLOORS][ROOMS_PER_FLOOR])
  {char types[MAX_LINE_LEN];
+  ifstream file(filename);
+  if (!file.is_open())
+   return false;
   for (int i = 0; i < NUM_FLOORS; i++)
    {for (int j = 0; j < ROOMS_PER_FLOOR; j++)
      {entityCounts[i][j] = 0;
@@ -61,9 +64,6 @@ bool loadGameStateFromFile(const char* filename,
      }
    }
   int objCheck = 1;
-  ifstream file(filename);
-  if (!file.is_open())
-   return false;
  // Player Location as F R //
  file >> types >> playerFloor >> playerRoom;
  file >> types >> energy;
