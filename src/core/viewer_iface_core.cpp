@@ -13,10 +13,10 @@ void renderDashboard(int playerFloor, int playerRoom, int energy, int time, int 
    {cout << "F" << playerFloor << "-R" << playerRoom << endl;}
   else
    {cout << "Not selected yet" << endl;}
-  cout << "| Energy Level: " << energy << endl;
-  cout << "| Time: " << time << endl;
-  cout << "| Score: " << score << endl;
-  cout << "|- Emergency Trips left: " << emergencyTripsLeft << endl;
+  cout << " Energy Level: " << energy << endl;
+  cout << " Time: " << time << endl;
+  cout << " Score: " << score << endl;
+  cout << " Emergency Trips left: " << emergencyTripsLeft << endl;
   // Inventory Printing //
   if (inventoryCount == 0)
    {cout << "No items\n";}
