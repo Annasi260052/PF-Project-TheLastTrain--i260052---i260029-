@@ -78,7 +78,7 @@ bool validateStartingRoom(int startFloor, int startRoom, const char horizontalCo
  // Lines are at max 70 columns long //
  char line[MAX_LINE_LEN];
  int floorsMoved = 0;
- while (file.getline(line, MAX_LINE_LEN))
+ while (floorsMoved < NUM_FLOORS && file.getline(line, MAX_LINE_LEN))
   {int startingPosition = -1;
    for (int i = 0; (line[i] != '\0' && line[i + 1] != '\0' && line[i + 2] != '\0' && line[i + 3] != '\0' && line[i + 4] != '\0'); i++)
     {if (line[i] == 'F' && line[i + 1] >= '1' && line[i + 1] <= '5' && line[i + 2] == '-' && line[i + 3] == 'R' && line[i + 4] == '1')
