@@ -5,10 +5,14 @@
 using namespace std;
 
 // Terminal UI and dashboard rendering using primitive parameters
-void renderDashboard( int energy, int time, int score,
+void renderDashboard(int playerFloor, int playerRoom, int energy, int time, int score,
                      const char inventory[MAX_INVENTORY_CAPACITY], int inventoryCount,
                      int emergencyTripsLeft)
- {
+ { // Room and values printing //
+  if (playerFloor > 0 && playerRoom > 0)
+   {cout << "F" << playerFloor << "-R" << playerRoom << endl;}
+  else
+   {cout << "Not selected yet" << endl;}
   cout << " Energy Level: " << energy << endl;
   cout << " Time: " << time << endl;
   cout << " Score: " << score << endl;
@@ -25,7 +29,7 @@ void renderDashboard( int energy, int time, int score,
  void renderRoomDetails(int floor, int room,
                        const char roomEntities[NUM_FLOORS][ROOMS_PER_FLOOR][MAX_ENTITIES_PER_ROOM],
                        int entityCount)
- {
+ {cout << "F" << (floor) << "-R" << (room) << endl;
   for (int i = 0; i < entityCount; i++)
    {cout << getEntityName(roomEntities[floor - 1][room - 1][i]) << endl;}
  }
