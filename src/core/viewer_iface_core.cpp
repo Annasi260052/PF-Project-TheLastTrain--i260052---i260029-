@@ -8,7 +8,8 @@ using namespace std;
 void renderDashboard(int playerFloor, int playerRoom, int energy, int time, int score,
                      const char inventory[MAX_INVENTORY_CAPACITY], int inventoryCount,
                      int emergencyTripsLeft)
- { // Room and values printing //
+ {printHeader("Game Status"); 
+  // Room and values printing //
   if (playerFloor > 0 && playerRoom > 0)
    {cout << "F" << playerFloor << "-R" << playerRoom << endl;}
   else
