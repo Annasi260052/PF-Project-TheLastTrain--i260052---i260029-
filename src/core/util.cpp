@@ -55,9 +55,13 @@ bool stringEquals(const char* a, const char* b)
  }
 // 4. //
 void printHeader(const char* title)
- {cout << '\n' << setw(26) << setfill('=') << '\n';
+ {for (int i = 0; i < 27; i++)
+   {cout << "=";}
+  cout << endl;
   cout << " " << title << endl;
-  cout << setw(26) << endl << setfill(' ');}
+  for (int i = 0; i < 27; i++)
+   {cout << "=";}
+  cout << endl;}
 // 5. //
 void clearScreen()
  {cout << '\n' << setw(26) << setfill('-') << endl << setfill(' ');} 

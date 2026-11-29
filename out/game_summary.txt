@@ -1,0 +1,21 @@
+- The Last Train -
+- - Game Summary - -
+You won!
+Final Score: 480
+Remaining Energy: 30
+Remaining Time: 8
+MASTER_KEY: [X]
+CLUE_4: [X]
+CLUE_2: [X]
+CLUE_7: [X]
+CABINET_UNLOCKED: [X]
+TRAIN_KEY: [X]
+FUSE_COLLECTED: -
+FUSE_INSTALLED: -
+LIFT_PASS: -
+LIFT2_ACTIVE: -
+PASSENGER_RESCUED: [X]
+CAT_CARRIER: [X]
+CAT_SECURED: [X]
+TRAIN_PREPARED: [X]
+Objectives done: 10/14
