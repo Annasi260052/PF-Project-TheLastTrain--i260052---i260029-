@@ -1,0 +1,19 @@
+9 9
+abc
+4 2
+move 4 3
+move 3 2
+move abc
+dance
+collect ^
+collect %
+collect %
+use @
+use %
+unlock 427
+move 4 1
+move 5 1
+unlock 123
+collect ^
+objectives
+quit

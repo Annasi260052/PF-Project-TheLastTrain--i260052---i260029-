@@ -303,15 +303,15 @@ bool handleUseCommand(char itemSymbol, int currentFloor, int currentRoom,
                 cout << "passenge is not rescued" << endl;
                 return false;
             } else if (!objectives[OBJ_CAT_SECURED]) {
-                cout << "cat is not secured" << endl;
+                cout << "Cat is not secured" << endl;
                 return false;
             } else {
                 objectives[OBJ_TRAIN_PREPARED] = true;
                 applyScoreDelta(score, SCORE_PREPARE_TRAIN);
                 objectives[OBJ_MISSION_WON] = true;
                 applyScoreDelta(score, SCORE_MISSION_VICTORY);
-                cout << "have completed the misson" << endl;
-                cout << "VICOTRY" << endl;
+                cout << "have completed the mission" << endl;
+                cout << "VICTORY" << endl;
                 applyResourceDelta(energy, time, COST_ITEM_USE_ENERGY, COST_ITEM_USE_TIME);
                 return true;
             }
