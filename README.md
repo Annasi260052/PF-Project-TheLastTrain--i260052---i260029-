@@ -22,6 +22,7 @@ g++ -std=c++17 -Wall -Wextra -Iinclude src/core/*.cpp -o last_train
 ```
 
 Type `help` in the game for a list of commands.
+Commands need a space to work like move 1 2
 
 ## Scripted Victory Run
 ```bash
